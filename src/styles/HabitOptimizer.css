@@ -1,0 +1,179 @@
+/* HabitOptimizer.css - загальний стиль сторінки */
+.habit-page {
+    background: linear-gradient(135deg,#eafaf0,#f6fff9);
+    min-height: 100vh;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    font-family: Inter, Roboto, Arial, sans-serif;
+    color: #123;
+}
+
+.habit-card {
+    width: 100%;
+    max-width: 1024px;
+    background: #ffffffdd;
+    border-radius: 14px;
+    box-shadow: 0 8px 28px rgba(10,20,10,0.06);
+    padding: 28px;
+}
+
+/* Header */
+.habit-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 16px;
+}
+
+.habit-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #1f6a44;
+}
+
+.habit-sub {
+    font-size: 13px;
+    color: #456;
+}
+
+/* layout */
+.habit-grid {
+    display: grid;
+    grid-template-columns: 1fr 420px;
+    gap: 20px;
+    align-items: start;
+}
+
+/* Left column sections */
+.section {
+    background: #fbfff9;
+    border-radius: 12px;
+    padding: 14px;
+    margin-bottom: 14px;
+    box-shadow: 0 3px 10px rgba(5,10,5,0.03);
+}
+
+/* form */
+.habit-form label {
+    display: block;
+    font-size: 13px;
+    margin-top: 8px;
+    color: #244;
+}
+
+.habit-form input[type="number"],
+.habit-form select,
+.habit-form button,
+.habit-form textarea {
+    width: 100%;
+    padding: 10px 12px;
+    margin-top: 6px;
+    border-radius: 8px;
+    border: 1px solid #dfeee1;
+    font-size: 14px;
+}
+
+.habit-form .row {
+    display: flex;
+    gap: 10px;
+}
+
+    .habit-form .row > * {
+        flex: 1;
+    }
+
+/* charts container */
+.charts-wrap {
+    height: 340px;
+}
+
+/* right column */
+.side-box {
+    position: sticky;
+    top: 24px;
+}
+
+.generate-btn {
+    width: 100%;
+    padding: 12px;
+    background: #2ecc71;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+    .generate-btn:hover {
+        background: #27ae60;
+    }
+
+/* badges */
+.badges {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.badge {
+    background: linear-gradient(180deg,#fff 0,#f1fff4 100%);
+    border: 1px solid #e4f6ea;
+    padding: 10px 12px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 13px;
+    color: #1f6a44;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+}
+
+/* ai output box */
+.ai-output {
+    white-space: pre-line;
+    color: #123;
+    font-size: 14px;
+    line-height: 1.45;
+}
+
+.ai-meta {
+    font-size: 12px;
+    color: #3b6;
+    margin-top: 8px;
+}
+
+/* microchat */
+.microchat {
+    margin-top: 12px;
+    border-radius: 10px;
+    padding: 10px;
+    background: #fff;
+    border: 1px solid #eef7ef;
+}
+
+    .microchat .messages {
+        max-height: 240px;
+        overflow: auto;
+        padding: 8px;
+    }
+
+    .microchat .input {
+        display: flex;
+        gap: 8px;
+        margin-top: 8px;
+    }
+
+    .microchat input {
+        flex: 1;
+        padding: 8px 10px;
+        border-radius: 8px;
+        border: 1px solid #e6f0e9;
+    }
+
+/* small util */
+.small {
+    font-size: 13px;
+    color: #456;
+}

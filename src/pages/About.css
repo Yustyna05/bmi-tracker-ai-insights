@@ -1,0 +1,10 @@
+.about-wrapper {
+    background: linear-gradient(135deg, #e0fce3, #f0fff4);
+    min-height: 100vh;
+}
+
+.about-content {
+    padding: 60px;
+    font-size: 18px;
+    color: #2d2d2d;
+}

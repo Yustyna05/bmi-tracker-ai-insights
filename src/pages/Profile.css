@@ -1,0 +1,39 @@
+.profile-wrapper {
+    background: linear-gradient(135deg, #e0fce3, #f0fff4);
+    min-height: 100vh;
+    padding: 0;
+    margin: 0;
+}
+
+.profile-columns {
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+    padding: 3rem 5%;
+}
+
+.chart-section {
+    flex: 1;
+    background-color: #f8f8f8;
+    padding: 2rem;
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.mealplan-section {
+    flex: 0.7;
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.recipe-box {
+    margin-top: 1rem;
+}
+
+    .recipe-box img {
+        max-width: 100%;
+        border-radius: 8px;
+        margin-top: 0.5rem;
+    }
